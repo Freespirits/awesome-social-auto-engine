@@ -44,6 +44,7 @@ Built as a companion to [Social Auto Engine](https://github.com/Freespirits/soci
 
 ## MCP Servers
 
+- [SocialMediaScraper MCP](https://github.com/aistudio12/socialmediascraper-mcp-node) — Preview social-data requests locally before opting into prepaid retrieval with four stdio tools and a dated 197-operation catalog ([docs](https://socialmediascraper.org/docs/), [pricing](https://socialmediascraper.org/pricing/)). MIT (adapter only). 0 stars (2026-12-06; niche-tool exception requested).
 - [meta-mcp-server](https://github.com/oliverames/meta-mcp-server) — 200+ Meta tools covering Pages, Instagram, Threads, and Ads. MIT.
 - [awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) — Comprehensive index of MCP servers including social media and content platforms. MIT. ~1.5k stars.
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Official reference MCP servers with best-practice auth, transport, and tool-registration patterns. MIT. ~70k stars.
