@@ -47,6 +47,7 @@ Built as a companion to [Social Auto Engine](https://github.com/Freespirits/soci
 - [meta-mcp-server](https://github.com/oliverames/meta-mcp-server) — 200+ Meta tools covering Pages, Instagram, Threads, and Ads. MIT.
 - [awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) — Comprehensive index of MCP servers including social media and content platforms. MIT. ~1.5k stars.
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Official reference MCP servers with best-practice auth, transport, and tool-registration patterns. MIT. ~70k stars.
+- [TokPortal](https://github.com/tokportal/tokportal-mcp) - Schedule posts and track results on TikTok and Instagram accounts operated by human managers. MIT connector. Paid managed accounts. ~3 stars.
 
 ## HTMX & FastAPI Dashboards
 
